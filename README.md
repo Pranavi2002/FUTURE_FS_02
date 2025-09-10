@@ -1,70 +1,134 @@
-# Getting Started with Create React App
+# Future Interns Task 2 - Mini E-Commerce App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully functional **frontend e-commerce app** built with **React.js**, **Bootstrap**, and **Context API**.  
+This project demonstrates a modern shopping experience, including product listing, cart management, checkout simulation, and user login/order history.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## **Live Demo**
 
-### `npm start`
+[Check it out on Netlify](https://pranavi-futureinternstask2.netlify.app/)  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## **Key Features**
 
-### `npm test`
+- ✅ Responsive product listing with product details
+- ✅ Shopping cart with add/remove/update quantity
+- ✅ Checkout simulation with form validation
+- ✅ User login/logout functionality
+- ✅ Order history tracking for logged-in users
+- ✅ Fully styled with **Bootstrap**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## **Screenshots**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Home Page
+![Home Page](screenshots/home.png)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Product Detail
+![Product Detail](screenshots/product-detail.png)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Cart Page
+![Cart Page](screenshots/cart.png)
 
-### `npm run eject`
+### Checkout
+![Checkout](screenshots/checkout.png)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Login / Orders
+![Login](screenshots/login.png)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## **Technologies Used**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **Frontend:** React.js  
+- **Styling:** Bootstrap 5  
+- **State Management:** Context API (`CartContext` & `UserContext`)  
+- **Routing:** React Router v6  
+- **APIs:** [FakeStoreAPI](https://fakestoreapi.com/) for product data  
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## **Project Structure**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```plaintext
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   ├── ProductCard.jsx
+│   └── CartItem.jsx
+├── context/
+│   ├── CartContext.jsx
+│   └── UserContext.jsx
+├── pages/
+│   ├── Home.jsx
+│   ├── ProductDetail.jsx
+│   ├── Cart.jsx
+│   ├── Checkout.jsx
+│   ├── Login.jsx
+│   └── Orders.jsx
+├── App.js
+├── index.js
+└── index.css
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Getting Started
 
-### Analyzing the Bundle Size
+### Prerequisites
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Node.js (v16+ recommended)
+- npm or yarn
 
-### Making a Progressive Web App
+### Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+git clone https://github.com/<your-username>/futureinterns-task2.git
+cd futureinterns-task2
+npm install
+npm start
+```
 
-### Advanced Configuration
+The app will run at [http://localhost:3000](http://localhost:3000)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## Build for Production
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm run build
+```
 
-### `npm run build` fails to minify
+This creates a `build` folder ready to deploy.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## Deployment
+
+This project can be deployed on **Netlify**, **Vercel**, or **GitHub Pages**.
+For Netlify:
+
+1. Go to [Netlify](https://www.netlify.com/) → New site → Deploy from GitHub
+2. Choose the repository.
+3. Your portfolio will be live with a public URL
+
+Netlify automatically rebuilds the site when you push changes to GitHub.
+
+---
+
+## 👩‍💻 Author
+### Pranavi Kolipaka
+Feel free to connect: 
+- [LinkedIn] (https://www.linkedin.com/in/vns-sai-pranavi-kolipaka-489601208/) 
+- [GitHub] (https://github.com/Pranavi2002)
+
+---
+
+## **License**
+
+This project is for educational purposes.
+
