@@ -1,13 +1,38 @@
+/* Reset some default browser styles */
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa; /* light gray background for Bootstrap feel */
+  color: #212529;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Remove link underline and inherit color */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Ensure header/footer text is readable */
+header, footer {
+  background-color: #212529; /* dark Bootstrap bg */
+  color: #fff;
+}
+
+/* Minor spacing tweaks */
+header a, footer a {
+  color: #fff;
+}
+
+/* Optional: adjust images in cards and product details */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Optional: add some spacing between main content and footer */
+main {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
 }
